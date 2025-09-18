@@ -1,0 +1,10 @@
+nome_produto = input("Digite o nome do produto: ")
+preco_produto = float(input("Digite preco do produto: "))
+quantidade = int(input("Digite a quantidade comprada: "))
+                       
+print(nome_produto)
+print(preco_produto)
+print(quantidade)
+print("nome do produto: {nome_produto}")
+print("Preço do produto:  {preco_produto}")
+print("Quantidade comprada: {quantidade}")  
